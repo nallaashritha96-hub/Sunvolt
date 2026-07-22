@@ -17,7 +17,7 @@ A full screen recording of the app running locally — login, customer creation,
 dashboard, product/stock view with low-stock filtering, and creating + confirming
 a sales challan (showing live stock deduction) — is available here:
 
-**[Watch the demo video](https://drive.google.com/file/d/1LXImsodj1j6bW4ArhhIhWcyKA5F0J93k/view?usp=sharing)**
+**[Watch the demo video](https://drive.google.com/file/d/14BHg5uUuJg9USKnhTNcGllFi5FfvfE74/view?usp=sharing)**
 
 ## Tech stack
 
